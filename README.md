@@ -18,3 +18,4 @@ Hi! I'm a Computer Science and Econometrics student at the University of Warsaw.
 
 ## 📚 Currently learning
 - SQL
+- Python 
